@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Monthsary Faith ko 💖</title> 
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"> 
+
+  <style>
+    * { box-sizing: border-box; } 
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Poppins', sans-serif;
+      color: #2b2b2b;
+      background: url('https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1400&q=60') center/cover no-repeat fixed;
+    } 
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255,211,226,.85), rgba(226,214,255,.75), rgba(210,246,255,.85));
+      backdrop-filter: blur(10px);
+      z-index: 1;
+    } 
+
+    .glass {
+      position: relative;
+      z-index: 2;
+      background: rgba(255,255,255,.75);
+      border-radius: 28px;
+      border: 1px solid rgba(255,255,255,.65);
+      box-shadow: 0 25px 60px rgba(0,0,0,.12);
+      width: min(900px, 94%);
+      padding: 2.6rem 2.1rem 2.2rem;
+      animation: fadeInUp .9s ease both;
+    } 
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px) scale(.98); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    } 
+
+    h1 {
+      text-align: center;
+      margin: 0 0 .25rem 0;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      letter-spacing: .4px;
+    } 
+
+    .names {
+      text-align: center;
+      margin-bottom: 1.8rem;
+      font-size: .95rem;
+      color: #6b7280;
+    } 
+
+    .subtitle {
+      text-align: center;
+      margin-bottom: 1.4rem;
+      color: #6b7280;
+      font-size: .9rem;
+    } 
+
+    textarea {
+      width: 100%;
+      min-height: 280px;
+      padding: 1.25rem 1.1rem;
+      border-radius: 18px;
+      border: 1px solid #e5e7eb;
+      resize: vertical;
+      line-height: 1.75;
+      font-size: 1.05rem;
+      outline: none;
+      background: rgba(255,255,255,.9);
+      font-family: 'Playfair Display', serif;
+      animation: fadeInUp .9s .05s ease both;
+    } 
+
+    textarea:focus {
+      border-color: #f0abfc;
+      box-shadow: 0 0 0 3px rgba(240,171,252,.3);
+    } 
+
+    .footer {
+      margin-top: 1.4rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+      justify-content: space-between;
+      align-items: center;
+      color: #6b7280;
+      font-size: .85rem;
+    } 
+
+    button {
+      border: none;
+      padding: .6rem 1.2rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+      font-size: .9rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,.08);
+      transition: transform .12s ease;
+    } 
+
+    button:hover { transform: translateY(-1px); } 
+
+    .btn-download { background: linear-gradient(135deg, #fbcfe8, #e9d5ff); }
+    .btn-copy { background: linear-gradient(135deg, #d9f99d, #a7f3d0); } 
+
+    audio { width: 100%; margin-top: 1.2rem; }
+  </style>
+</head>
+<body> 
+
+  <div class="overlay"></div> 
+
+  <div class="glass">
+    <h1>Happy Monthsary Naro ko ✨</h1>
+    <p class="names">From: <strong>Karl Justin Rivera</strong> — To: <strong>Faith Alonzo</strong></p>
+    <p class="subtitle">I made this little space just for us — something you can open anytime you want to feel loved. 💌</p> 
+
+    <textarea id="letter">
+My Faith,
+
+Happy monthsary to Mahal ko. Every day with you feels softer, warmer, and a little more beautiful than the one before it. Thank you for staying, for understanding me, and for choosing me — even on my not‑so‑perfect days. 
+
+This isn’t just a page and a few words. It’s a reminder that you are appreciated, cared for, and deeply important to me. I hope we grow through every season together, learning, laughing, and loving more gently each time. 
+
+Here’s to more memories, more sunsets, more late‑night talks — and to us, always. 
+
+I wanted this gift to come with a few words — not because the gift isn’t enough, but because you mean so much more than anything I could ever wrap.
+Thank you for the laughter you bring into my days, the comfort you give when I feel unsure, and the way you somehow make ordinary moments feel special. Being with you has taught me patience, kindness, and what it feels like to be genuinely cared for. 
+
+This gift is just a small reminder of how grateful I am for you — for your heart, your smile, and the way you stay by my side. I hope it makes you feel loved, appreciated, and reminded that I’m always thinking of you.
+Here’s to many more memories together, and to everything beautiful still ahead of us.
+With all my love,
+Karl Justin Rivera 
+
+
+    </textarea> 
+
+    <div class="footer">
+      <span>Sayong sayo lng ako naroo kooo</span>
+      <div style="display:flex; gap:.5rem;">
+        <button class="btn-download" onclick="downloadLetter()">Download as TXT</button>
+        <button class="btn-copy" onclick="copyLetter()">Copy Text</button>
+      </div>
+    </div> 
+
+    <audio controls loop>
+      <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_9e1c57f4a9.mp3?filename=romantic-inspiration-112199.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div> 
+
+  <script>
+    function downloadLetter() {
+      const text = document.getElementById('letter').value;
+      const blob = new Blob([text], { type: 'text/plain' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'monthsary-letter.txt';
+      link.click();
+    } 
+
+    function copyLetter() {
+      const textarea = document.getElementById('letter');
+      textarea.select();
+      textarea.setSelectionRange(0, 99999);
+      document.execCommand('copy');
+      alert('Copied to clipboard!');
+    }
+  </script>
+</body>
+</html>
